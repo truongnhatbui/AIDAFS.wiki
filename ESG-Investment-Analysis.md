@@ -85,25 +85,31 @@ Proactivity: Identifies risks and opportunities early to guide investment decisi
 
 # Example: AI in ESG Investment Analysis
 
-Scenario:
+**Scenario:**
+
 A fund manager is evaluating investments in clean energy companies.
 
-AI Workflow:
+**AI Workflow:**
 
-Data Collection:
+1. Data Collection:
 
 Collect ESG scores from ratings providers (e.g., MSCI, Sustainalytics).
 Use NLP to extract additional data from annual reports and sustainability disclosures.
-Sentiment Analysis:
+
+2. Sentiment Analysis:
 
 Monitor social media for public opinions on these companies.
-Risk Assessment:
+
+3. Risk Assessment:
 
 Predict regulatory risks or operational challenges using historical ESG data.
-Portfolio Optimization:
+
+4. Portfolio Optimization:
 
 Generate a diversified portfolio of clean energy companies aligned with ESG objectives and expected returns.
-Outcome:
+
+**Outcome:**
+
 An optimized investment strategy that balances sustainability with profitability.
 
 # Future Trends in ESG Analysis with AI
