@@ -1,6 +1,8 @@
 # Cognitive Project Management for AI (CPMAI) Methodology
 
-![]( https://lh6.googleusercontent.com/NoYYFkLDefU92p3N8p0jQBvZFHe46fFuajNExtdp0VvEam6U-tJySLCE1ij4J7NTuZAy-8tB1jKym-W9PKSB2Vt_I6nlS_bFI8ZyX1yzVKJZ7rKAwsdeVTSLBz9XIKjtzRuCnRZD9GFpUlIFRw)
+![CPMAI Methodoogy]( https://lh6.googleusercontent.com/NoYYFkLDefU92p3N8p0jQBvZFHe46fFuajNExtdp0VvEam6U-tJySLCE1ij4J7NTuZAy-8tB1jKym-W9PKSB2Vt_I6nlS_bFI8ZyX1yzVKJZ7rKAwsdeVTSLBz9XIKjtzRuCnRZD9GFpUlIFRw)
+
+![Source: Cognilytica – CPMAI Methodology Phase Artifacts](https://www.cognilytica.com/wp-content/uploads/2022/06/Screen-Shot-2022-06-24-at-2.59.45-PM-e1656359086573.png)
 
 There are six primary CPMAI phases, all of which are iterative and data-centric:
 
