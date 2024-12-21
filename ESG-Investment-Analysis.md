@@ -94,6 +94,7 @@ A fund manager is evaluating investments in clean energy companies.
 1. Data Collection:
 
 Collect ESG scores from ratings providers (e.g., MSCI, Sustainalytics).
+
 Use NLP to extract additional data from annual reports and sustainability disclosures.
 
 2. Sentiment Analysis:
