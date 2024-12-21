@@ -7,16 +7,19 @@ Here’s a categorized breakdown of dozens of AI use cases in financial services
 ### Chatbots and Virtual Assistants
 
 Provide instant, 24/7 customer support.
+
 Handle routine queries like account balances or transaction disputes.
 
 ### Personalized Financial Recommendations
 
 Suggest investment options based on risk appetite and goals.
+
 Recommend tailored credit or insurance products.
 
 ### Customer Onboarding
 
 Streamline account opening through automated identity verification (KYC).
+
 Use OCR and NLP to digitize document processing.
 
 ### Churn Prediction
