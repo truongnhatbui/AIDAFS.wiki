@@ -1,4 +1,4 @@
-# Cognitive Project Management for AI (CPMAI) Methodology
+Vendor-neutral, data-centric, AI-specific, Iterative methodology for running and managing AI, ML, and cognitive technology projects
 
 ![CPMAI Methodoogy]( https://lh6.googleusercontent.com/NoYYFkLDefU92p3N8p0jQBvZFHe46fFuajNExtdp0VvEam6U-tJySLCE1ij4J7NTuZAy-8tB1jKym-W9PKSB2Vt_I6nlS_bFI8ZyX1yzVKJZ7rKAwsdeVTSLBz9XIKjtzRuCnRZD9GFpUlIFRw)
 
